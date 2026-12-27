@@ -1,0 +1,4 @@
+- :func:`model_selection.permutation_test_score` now computes row indices once
+  per group and reuses them across permutations for supported NumPy arrays.
+  This speeds up shuffling when there are many groups.
+  By :user:`MightBeFonias`.
